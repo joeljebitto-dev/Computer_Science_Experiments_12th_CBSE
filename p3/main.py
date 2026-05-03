@@ -1,3 +1,4 @@
+# To write a python program to display the capitalized words, maximum length word in the text file
 import string
 
 
@@ -36,7 +37,6 @@ if __name__ == "__main__":
     with open("note.txt", "r") as fh:
         words = fh.read().split()
 
-    # Remove punctuation from words
     words = [clean_word(word) for word in words]
     words = [word for word in words if word != ""]
 
